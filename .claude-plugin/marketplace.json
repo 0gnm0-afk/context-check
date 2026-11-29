@@ -1,0 +1,5 @@
+{
+  "name": "context-check",
+  "owner": { "name": "0gnm0-afk" },
+  "plugins": [{ "name": "context-check", "source": "./" }]
+}
